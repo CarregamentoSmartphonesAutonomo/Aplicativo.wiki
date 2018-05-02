@@ -20,7 +20,7 @@
 
 Membro|Usuário no git
 ------------ | -------------
-Hugo Martins|[@hugomartins013] (https://github.com/hugomartins013)
+Hugo Martins|[@hugomartins013](https://github.com/hugomartins013)
 Lucas Rufino|[@lucaslrt](https://github.com/lucaslrt)
 Kléber Brito|[@kleberbritomoreira10](https://github.com/kleberbritomoreira10)
 Mayara Barbosa|[@mayarabarbosas](https://github.com/mayarabarbosas)
