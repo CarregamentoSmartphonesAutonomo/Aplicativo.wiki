@@ -14,11 +14,11 @@
 
 >> [Diagrama de Classe]()
 
->> [M0delo de Entidade e Relacionamento]()
+>> [Modelo de Entidade e Relacionamento]()
 
 >**Releases**
 
->> [1ª Release]()
+>> [1ª Release](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/Release-1)
 
 ### Equipe do projeto:
 
