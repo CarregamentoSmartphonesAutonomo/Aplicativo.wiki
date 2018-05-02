@@ -12,6 +12,10 @@
 
 >> [Documento de Arquitetura]()
 
+>> [Diagrama de Classe]()
+
+>> [MOdelo de Entidade e Relacionamento]()
+
 >**Releases**
 
 >> [1ª Release]()
