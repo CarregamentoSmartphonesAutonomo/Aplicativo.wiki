@@ -14,7 +14,7 @@
 
 >> [Diagrama de Classe]()
 
->> [MOdelo de Entidade e Relacionamento]()
+>> [M0delo de Entidade e Relacionamento]()
 
 >**Releases**
 
