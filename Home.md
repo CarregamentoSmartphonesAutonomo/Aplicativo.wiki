@@ -12,7 +12,7 @@
 
 >> [Documento de Arquitetura]()
 
->> [Diagrama de Classe]()
+>> [Diagrama de Classe](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/Diagrama-de-Classe)
 
 >> [Diagrama de Casos de Uso]()
 
