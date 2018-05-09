@@ -8,4 +8,4 @@ A primeira Release foi composta de 3 iterações:
 
 >> [3ª Iteração](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/Itera%C3%A7%C3%A3o-3)
 
->> [4ª Iteração]()
+>> [4ª Iteração](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/Itera%C3%A7%C3%A3o-4)
