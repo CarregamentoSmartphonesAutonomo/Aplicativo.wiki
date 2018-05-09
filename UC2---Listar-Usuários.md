@@ -1,0 +1,36 @@
+# **Especificação de caso de Uso - Cadastrar Usuário**
+
+##  ***CaCelu***
+   
+### **Versão 1.0**
+
+### Histórico da Revisão
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+12/04/2018| 1.0 | Criação do documento | Hugo Martins
+
+#### 1. Caso de Uso: UC02 - Listar Usuários
+
+##### 1.1 Breve Descrição
+
+##### 1.2 Escopo
+Sistema CaCelu
+##### 1.3 Nível
+
+##### 1.4 Ator Principal
+
+#### 2. Pré-Condições
+.
+#### 3. Pós-Condições
+.
+
+#### 4. Fluxo de Eventos
+##### 4.1 Fluxo Básico
+Ator | Sistema
+-----|----
+
+##### 4.2 Fluxos Alternativos
+
+##### 4.3 Fluxo de Exceção
+
+
