@@ -15,7 +15,7 @@ A finalidade do documento de arquitetura é apresentar uma visão acerca da arqu
 Esse documento trata de elementos arquiteturais e leva em consideração as especificações do casos de uso e o diagrama de classes.
 
 ##### 1.3               Referências
-[Casos de Uso](Requisitos-e-rastreabilidade)
+![Casos de Uso](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/casos%20de%20uso.png)
 
 ![Diagrama de Classe](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/Diagrama%20de%20Classe%20CaCelu.png)
 
