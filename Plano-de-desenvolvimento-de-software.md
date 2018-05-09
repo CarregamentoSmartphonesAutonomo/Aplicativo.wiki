@@ -73,11 +73,6 @@ Guillermo Alvarez|Interessado
 #### 4.                  Processo de Gerenciamento
 Nessa seção estão descritos alguns tópicos em relação ao projeto, como estimativas do projeto, marcos e iterações e também os recursos utilizados.	
 ##### 4.1               Estimativas do Projeto
-Prazo|83 dias
--------|---------------|----
-Data inicial:|11/04
-Data final:| 13/06
-
 Prazo|63 dias
 -----|------
 Data inicial:|11/04
