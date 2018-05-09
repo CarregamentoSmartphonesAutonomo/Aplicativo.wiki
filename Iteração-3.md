@@ -1,18 +1,16 @@
 ### 3ª Iteração
 
-**Data de início:**
+**Data de início: 09/05**
 
-**Data de fim:**
+**Data de fim: 22/05**
 
 #### Artefatos Produzidos
 [Plano de Iteração]()
 
 #### Casos de Uso
-[UC07]()
+[UC07 - Visualizar Saldo Devedor]()
 
-[UC08]()
-
-[UC09]()
+[UC08 - Efetuar Pagamento]()
 
 #### Fim da iteração
 ###### Mudanças solicitadas
