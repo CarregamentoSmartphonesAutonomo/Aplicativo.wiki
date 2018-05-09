@@ -1,4 +1,4 @@
-# **Especificação de caso de Uso - Efetuar Login**
+# **Especificação de caso de Uso - Editar Usuário**
 
 ##  ***CaCelu***
    
@@ -7,9 +7,9 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-12/04/2018| 1.0 | Criação do documento | Hugo Martins
+27/04/2018| 1.0 | Criação do documento | Hugo Martins
 
-#### 1. Caso de Uso: UC03 - Efetuar Login
+#### 1. Caso de Uso: UC4 - Editar Usuário
 
 ##### 1.1 Breve Descrição
 
