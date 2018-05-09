@@ -92,8 +92,7 @@ Iteração|Casos de Uso|Data de início|Data de Fim
 02|UC06 - Resgatar Senha|25/04|08/05
 03|UC07 - Visualizar Saldo Devedor|09/05|22/05
 03|UC08 - Efetuar Pagamento|09/05|22/05
-04|UC09 - Realizar Reconhecimento Facial|23/05|13/06
-04|UC10 - Liberar Cabine|23/05|13/06
+04|UC09 - Liberar Cabine|23/05|13/06
 
 ##### 4.2.2          Recursos Humanos do Projeto
  Os recursos humanos do projeto consistem em uma equipe é formada por três integrantes:
