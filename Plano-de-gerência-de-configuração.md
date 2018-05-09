@@ -34,4 +34,4 @@ Para cada caso de uso a ser resolvido, deve-se criar uma _branch_, dentro da _br
 
 Após a mesclagem da _branch_ do caso de uso desenvolvido com a _branch dev_, a _branch_ do caso de uso deve ser apagada do repositório.
 
-![git]()
+![git](https://i.imgur.com/ZODPzme.png)
