@@ -7,7 +7,7 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-11/04/2016|1.0|Criação do documento|Hugo Martins
+11/04/2018|1.0|Criação do documento|Hugo Martins
 
 #### 1.                  Introdução
 Esse documento apresenta uma visão geral acerca do projeto de desenvolvimento do aplicativo CaCelu.
