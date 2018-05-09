@@ -1,4 +1,4 @@
-# **Especificação de caso de Uso - Cadastrar Usuário**
+# **Especificação de caso de Uso - Listar Usuários**
 
 ##  ***CaCelu***
    
