@@ -1,18 +1,16 @@
 ### 4ª Iteração
 
-**Data de início:**
+**Data de início: 23/05**
 
-**Data de fim:**
+**Data de fim: 13/06**
 
 #### Artefatos Produzidos
 [Plano de Iteração]()
 
 #### Casos de Uso
-[UC07]()
+[UC09 - Realizar Reconhecimento Facial]()
 
-[UC08]()
-
-[UC09]()
+[UC10 - Liberar Cabine]()
 
 #### Fim da iteração
 ###### Mudanças solicitadas
