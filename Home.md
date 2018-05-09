@@ -14,6 +14,8 @@
 
 >> [Diagrama de Classe]()
 
+>> [Diagrama de Casos de Uso]()
+
 >> [Modelo de Entidade e Relacionamento]()
 
 >**Releases**
