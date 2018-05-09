@@ -8,7 +8,7 @@
 
 >> [Plano de Desenvolvimento de Software](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/Plano-de-desenvolvimento-de-software)
 
->> [Plano de Gerência de Configuração]()
+>> [Plano de Gerência de Configuração](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/Plano-de-ger%C3%AAncia-de-configura%C3%A7%C3%A3o)
 
 >> [Documento de Arquitetura]()
 
