@@ -1,18 +1,18 @@
 ### 1ª Iteração
 
-**Data de início:**
+**Data de início: 11/04**
 
-**Data de fim:**
+**Data de fim: 24/04**
 
 #### Artefatos Produzidos
 [Plano de Iteração]()
 
 #### Casos de Uso
-[UC01]()
+[UC01 - Cadastrar Usuário]()
 
-[UC02]()
+[UC02 - Listar Usuários]()
 
-[UC03]()
+[UC03 - Efetuar Login]()
 
 #### Fim da iteração
 ###### Mudanças solicitadas
