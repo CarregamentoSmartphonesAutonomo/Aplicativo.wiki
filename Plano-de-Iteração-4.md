@@ -39,6 +39,5 @@ O plano está organizado nos seguintes aspectos:
 Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plano de Desenvolvimento de Software]().
 
 #### 4.                  Casos de Uso
-[UC09 - Realizar Reconhecimento Facial]()
 
-[UC10 - Liberar Cabine]()
+[UC09 - Liberar Cabine]()
