@@ -6,7 +6,7 @@
 
 >> [Documento de Visão]()
 
->> [Plano de Desenvolvimento de Software]()
+>> [Plano de Desenvolvimento de Software](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/Plano-de-desenvolvimento-de-software)
 
 >> [Plano de Gerência de Configuração]()
 
