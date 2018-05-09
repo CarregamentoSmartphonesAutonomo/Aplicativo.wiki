@@ -39,6 +39,6 @@ O plano está organizado nos seguintes aspectos:
 Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plano de Desenvolvimento de Software]().
 
 #### 4.                  Casos de Uso
-[UC07 - Visualizar Saldo Devedor]()
+[UC07 - Visualizar Saldo Devedor](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC7-Visualizar-Saldo-Devedor)
 
-[UC08 - Efetuar Pagamento]()
+[UC08 - Efetuar Pagamento](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC8-Efetuar-Pagamento)
