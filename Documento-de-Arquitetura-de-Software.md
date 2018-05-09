@@ -1,7 +1,4 @@
-
-# **Documento de Arquitetura de Software**
-
-##  ***CaCelu***
+##  ***CaCelu (Carregamento de Celular)***
 
 ### **Versão 1.0**
 
@@ -37,7 +34,7 @@ A camada Controller é responsável por processar as informações provenientes 
 
 Na imagem abaixo pode ser vista a estrutura de comunicação estabelecida entre as camadas.
 
-![arquitetura](http://i.imgur.com/hJJkSJH.png)
+![Arquitetura](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/Diagrama%20de%20Classe%20CaCelu.png)
 
 #### 3.                  Metas, Restrições e Decisões Arquiteturais
 
