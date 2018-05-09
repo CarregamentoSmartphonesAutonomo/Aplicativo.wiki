@@ -1,24 +1,19 @@
 
 # **Documento de Arquitetura de Software**
 
-##  ***SiMCTA***
+##  ***CaCelu***
 
-### **Versão 2.0**
+### **Versão 1.0**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-06/09/2015|1.0|Criação do documento|Emilie Morais
-26/09/2015|1.5|Atualização da definição da arquitetura e diagramas de classes| Ítalo Paiva
-21/11/2015|2.0|Atualização do documento | Ítalo Paiva
-21/11/2015|2.0|Ajustes no textos do documento e na seção de casos de uso| Emilie Morais
-21/11/2015|2.0|Atualização da seção da Visão Lógica | Ítalo Paiva
-21/11/2015|2.0|Atualização da seção da Visão de Implantação | Ítalo Paiva
+06/09/2015|1.0|Criação do documento|Kleber Brito
 
 #### 1.                  Introdução
-Esse documento apresenta uma visão acerca da arquitetura de software utilizada para o desenvolvimento do SiMCTA.
+Esse documento apresenta uma visão acerca da arquitetura de software utilizada para o desenvolvimento do CaCelu.
 ##### 1.1               Finalidade
-A finalidade do documento de arquitetura é apresentar uma visão acerca da arquitetura a ser utilizada de modo a estabelecer um padrão de projeto e possibilitar uma melhor modularização e manutenabilidade para o SiMCTA.
+A finalidade do documento de arquitetura é apresentar uma visão acerca da arquitetura a ser utilizada de modo a estabelecer um padrão de projeto e possibilitar uma melhor modularização e manutenabilidade para o CaCelu.
 ##### 1.2               Escopo
 Esse documento trata de elementos arquiteturais e leva em consideração as especificações do casos de uso e o diagrama de classes.
 
