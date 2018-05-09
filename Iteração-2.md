@@ -1,18 +1,18 @@
 ### 2ª Iteração
 
-**Data de início:**
+**Data de início: 25/04**
 
-**Data de fim:**
+**Data de fim: 08/05**
 
 #### Artefatos Produzidos
 [Plano de Iteração]()
 
 #### Casos de Uso
-[UC04]()
+[UC04 - Editar Usuário]()
 
-[UC05]()
+[UC05 - Excluir Usuário]()
 
-[UC06]()
+[UC06 - Resgatar Senha]()
 
 #### Fim da iteração
 ###### Mudanças solicitadas
