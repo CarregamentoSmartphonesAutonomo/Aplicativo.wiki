@@ -40,4 +40,4 @@ Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plan
 
 #### 4.                  Casos de Uso
 
-[UC09 - Liberar Cabine]()
+[UC09 - Liberar Cabine](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC9-Liberar-Cabine)
