@@ -1,3 +1,3 @@
 # **Diagrama de Classe**
 
-![CaCelu](https://imgur.com/nPHEOQg.png)
+![CaCelu](https://i.imgur.com/a/nPHEOQg.png)
