@@ -85,7 +85,7 @@ O projeto está dividido em iterações e cada iteração é divida em quatro fa
 Iteração|Casos de Uso|Data de início|Data de Fim
 -------|---------------|---------|----------
 01|UC01 - Cadastrar Usuário|11/04|24/04
-01|UC02 - Listar Usuários|11/04/24/04
+01|UC02 - Listar Usuários|11/04|24/04
 01|UC03 - Efetuar Login|11/04|24/04
 02|UC04 - Editar Usuário|25/04|08/05
 02|UC05 - Excluir Usuário|25/04|08/05
