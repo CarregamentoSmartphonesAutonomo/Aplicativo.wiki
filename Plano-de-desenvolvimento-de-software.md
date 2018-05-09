@@ -78,6 +78,11 @@ Prazo|83 dias
 Data inicial:|11/04
 Data final:| 13/06
 
+Prazo|63 dias
+-----|------
+Data inicial:|11/04
+Data final:| 13/06
+
 #### 4.2               Plano do Projeto
 O projeto está dividido em iterações e cada iteração é divida em quatro fases de acordo com o processo utilizado. As fases são: Concepção, Elaboração, Construção e Transição. 
 
