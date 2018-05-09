@@ -8,7 +8,7 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-06/09/2015|1.0|Criação do documento|Kleber Brito
+09/05/2018|1.0|Criação do documento|Kleber Brito
 
 #### 1.                  Introdução
 Esse documento apresenta uma visão acerca da arquitetura de software utilizada para o desenvolvimento do CaCelu.
@@ -20,7 +20,8 @@ Esse documento trata de elementos arquiteturais e leva em consideração as espe
 ##### 1.3               Referências
 [Casos de Uso](Requisitos-e-rastreabilidade)
 
-[Diagrama de Classes](Diagrama-de-Classe-Iteração-6)
+![Diagrama de Classe](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/Diagrama%20de%20Classe%20CaCelu.png)
+
 
 ##### 1.4               Visão Geral
 
@@ -28,13 +29,11 @@ Nesse documento é apresentada a representação da arquitetura, suas metas e re
 
 #### 2.                  Representação da Arquitetura
 
-Para o SiMCTA é proposta uma arquitetura de quatro camadas, sendo elas: _Model, View, Controller_ e _DAO_.
+Para o CaCelu é proposta uma arquitetura de três camadas, sendo elas: Model, View e Controller.
 
-A camada _Model_ é responsável por estabelecer o domínio da aplicação na solução proposta, contendo as regras de negócio inerentes ao contexto. Ela se comunica diretamente apenas com as camadas _Controller_ e _DAO_.
+A camada _Model_ é responsável por estabelecer o domínio da aplicação na solução proposta, contendo as regras de negócio inerentes ao contexto. Ela se comunica diretamente apenas com a camada Controller.
 
-A camada _Controller_ é responsável por processar as informações provenientes da _View_, ou seja, informações solicitadas pelo usuário, controlando o fluxo da aplicação e utilizando ou alterando dados da _Model_. Essa camada também estabelece comunicação com o banco de dados por intermédio da camada _DAO_.
-
-Dessa forma, a camada _DAO (Data Access Object)_ é responsável por realizar a persistência no banco de dados.
+A camada Controller é responsável por processar as informações provenientes da View, ou seja, informações solicitadas pelo usuário, controlando o fluxo da aplicação e utilizando ou alterando dados da Model.
 
 Na imagem abaixo pode ser vista a estrutura de comunicação estabelecida entre as camadas.
 
