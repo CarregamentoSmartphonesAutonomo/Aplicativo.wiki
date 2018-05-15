@@ -34,7 +34,7 @@ A camada Controller é responsável por processar as informações provenientes 
 
 Na imagem abaixo pode ser vista a estrutura de comunicação estabelecida entre as camadas.
 
-![Arquitetura](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/Diagrama%20de%20Classe%20CaCelu.png)
+![Arquitetura](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/Arquitetura.png)
 
 #### 3.                  Metas, Restrições e Decisões Arquiteturais
 
