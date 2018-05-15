@@ -28,7 +28,7 @@ Nesse documento é apresentada a representação da arquitetura, suas metas e re
 
 Para o CaCelu é proposta uma arquitetura de três camadas, sendo elas: Model, View e Controller.
 
-A camada _Model_ é responsável por estabelecer o domínio da aplicação na solução proposta, contendo as regras de negócio inerentes ao contexto. Ela se comunica diretamente apenas com a camada Controller.
+A camada Model é responsável por estabelecer o domínio da aplicação na solução proposta, contendo as regras de negócio inerentes ao contexto. Ela se comunica diretamente apenas com a camada Controller.
 
 A camada Controller é responsável por processar as informações provenientes da View, ou seja, informações solicitadas pelo usuário, controlando o fluxo da aplicação e utilizando ou alterando dados da Model.
 
@@ -40,9 +40,8 @@ Na imagem abaixo pode ser vista a estrutura de comunicação estabelecida entre 
 
 A arquitetura escolhida permite ao sistema uma maior modularização, facilitando a manutenção do software e a integração com futuros módulos previstos.
 
-O sistema deve ser implementado utilizando a linguagem Java e o banco de dados MySQL.
+O sistema deve ser implementado utilizando a linguagem Java para android e como banco de dados a API Firebase.
 
-As decisões arquiteturais críticas foram documentas como [Memórias Técnicas](Memórias-técnicas).
 
 #### 4.                  Visão de Casos de Uso
 
