@@ -69,7 +69,7 @@ através da comunicação com a Model, esta que se comunica com o banco de dados
 
 A camada View deve conter apenas as classes responsáveis pelos componentes gráficos e visuais de interação com o usuário. As classes desta camada só se comunicam com as classes da camada Controller, enviando requisições.
 
-A camada _Controller_ contém as classes responsáveis por receber as requisições das classes da _View_ e para se comunicar com as classes da camada Model. Esta camada pode se comunicar com todas as classes das outras camadas, de modo estabelecer o fluxo da aplicação.
+A camada Controller contém as classes responsáveis por receber as requisições das classes da _View_ e para se comunicar com as classes da camada Model. Esta camada pode se comunicar com todas as classes das outras camadas, de modo estabelecer o fluxo da aplicação.
 
 A camada Model contém as classes que representam o domínio da aplicação, contendo as regras de negócio implementadas. As classes desta camada podem se comunicar com as classes da camada Controller e com os dados presentes no Firebase que serão incorporados nos modelos.
 
@@ -79,60 +79,14 @@ A imagem abaixo exemplifica as comunicações entre as camadas elucidadas acima.
 
 ![Arquitetura](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/Arquitetura.png)
 
-#### 6.                  Visão de Implementação
+#### 6.    Visão de dados
 
-A visão de implementação está dividida em pacotes de acordo com as camadas estabelecidas.
+Na visão de dados é apresentado o MER, modelo que representam as entidades e relacionamentos no banco de dados.
 
-###### 6.1 _Model_
+![MER](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/MER%20CaCelu.png)
 
-Na camada de _Model_ foram diagramadas duas visões, uma visão geral apresentando apenas os nomes das classes que compõem a camada e uma visão específica sendo representada pelo diagrama de classes.
 
-###### Pacote Model - Geral
-Na visão geral do pacote está representada uma classe genérica criada para o pacote, onde todas as classes pertencentes a essa camada são subclasse dessa classe.
-
-![Diagrama-model-geral-4-iteracao](http://i.imgur.com/cW9bFPw.png)
-
-###### Pacote Model - Específico
-Na visão específica do pacote está representado o diagrama de classes do sistema. Nesta camada foi utilizada uma **__Indireção__** com a **_Invenção Pura_** das classes _Service_ e _ServiceItem_, que não faziam parte do domínio mas foram criadas para aliviar outras classes e facilitar a implementação. Foram utilizados os padrões **_Composite_** para representar a relação Todo-Parte entre Pacote e cursos.
-
-![Diagrama-de-Model-Iteração-6](http://imgur.com/A0AVgj2.png)
-
-###### 6.2 _DAO_
-
-Na visão do pacote de _DAO_ podem ser vistas as classes pertencentes ao pacote responsáveis pela persistência no banco e as classes responsáveis por realizar a conexão com o banco.
-
-Nesta camada foi utilizada **Invenção Pura** da classe abstrata _DAO_ para definir métodos comuns às classes de persistência de cada entidade, uma **Indireção** junto com o padrão criacional **Singleton** com a criação da classe _FactoryConnection_ para intermediar a conexão com o banco de dados.
-
-![classes-dao](http://i.imgur.com/61C5Kl9.png)
-
-###### 6.3 _View_
-
-A modelagem das classes da camada de View destacam o uso dos Padrões de Projeto **_Decorator_** para decorar os formulários de CRUD das diversas classes com as respectivas operações e **_Template_** **_Method_** para definir a ordem de criação dos elementos na tela.
-
-![Diagrama-de-View-Iteração-4](http://i.imgur.com/6NBeU5v.png)
-
-###### 6.4 _Controller_
-
-A modelagem seguinte apresenta uma solução utilizando uma indireção aplicada com o padrão **_Template_** **_Method_** em uma herança incompleta para as classes responsáveis pela matrícula do aluno em curso.
-
-![Diagrama-controller-4-iteracao](http://i.imgur.com/55uFgDc.png)
-
-#### 7.    Visão de dados
-
-Na visão de dados são apresentados os dois modelos que representam as entidades e relacionamentos no banco de dados.
-
-##### Modelo conceitual
-
-No modelo conceitual é apresentado o Diagrama Entidade-Relacionamento.
-
-![der-6](http://imgur.com/mrvwQB1.png)
-
-##### Modelo lógico
-
-No modelo lógico é apresentado o diagrama de esquema do banco de dados.
-![de-6](http://imgur.com/zqt51j4.png)
-
-#### 8.   Visão de Implantação
+#### 7.   Visão de Implantação
 
 A aplicação será executada em um computador pessoal operando o Sistema Operacional Windows XP _Service Pack_ 3. Como aplicação Java, será utilizado a _Java Virtual Machine_ (JVM) 1.7 como ambiente de execução da aplicação, onde será gerado um arquivo _.jar_  contendo a aplicação.
 
