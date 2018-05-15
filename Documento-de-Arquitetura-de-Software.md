@@ -84,16 +84,3 @@ A imagem abaixo exemplifica as comunicações entre as camadas elucidadas acima.
 Na visão de dados é apresentado o MER, modelo que representam as entidades e relacionamentos no banco de dados.
 
 ![MER](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/MER%20CaCelu.png)
-
-
-#### 7.   Visão de Implantação
-
-A aplicação será executada em um computador pessoal operando o Sistema Operacional Windows XP _Service Pack_ 3. Como aplicação Java, será utilizado a _Java Virtual Machine_ (JVM) 1.7 como ambiente de execução da aplicação, onde será gerado um arquivo _.jar_  contendo a aplicação.
-
-Para executar o arquivo _.jar_ no Windows, deve ser criado um arquivo _.bat_ contendo o código que iniciará a aplicação Java. Para o acesso do usuário à aplicação, um atalho do Windows para o arquivo _.bat_ deve ser criado contendo o ícone da logomarca da empresa.
-
-Para a utilização do banco de dados pela aplicação, deve ser instalado no Windows o Banco de Dados MySQL 5.5.44 e executado o _script_ para a criação do banco de dados utilizado pela aplicação.
-
-A Figura abaixo mostra a visão de implantação descrita:
-
-![implantacao](http://i.imgur.com/pSsI2rf.png)
