@@ -49,7 +49,7 @@ Os casos de uso foram definidos conforme imagem mostrada abaixo:
 
 ![Casos de Uso](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/casos%20de%20uso.png)
 
-[UC01-Cadastrar Usuário](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC01---Cadastrar-Usu%C3%A1rio)
+[UC1 Cadastrar Usuário](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC01---Cadastrar-Usu%C3%A1rio)
 
 [UC2 Listar Usuários](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC2---Listar-Usu%C3%A1rios)
 
