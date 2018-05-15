@@ -49,16 +49,23 @@ Os casos de uso foram definidos conforme imagem mostrada abaixo:
 
 ![Casos de Uso](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/casos%20de%20uso.png)
 
-[UC01-Cadastrar Usuário](UC01---Cadastrar-curso)
+[UC01-Cadastrar Usuário](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC01---Cadastrar-Usu%C3%A1rio)
 
-[UC02-Efetuar Login](UC05---Cadastrar-pacote)
+[UC2 Listar Usuários](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC2---Listar-Usu%C3%A1rios)
 
-[UC03-Editar Usuário](UC09---Matricular-aluno)
+[UC3 Efetuar Login](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC3---Efetuar-Login)
 
-[UC04-Excluir Usuário](UC18---Abrir-turma)
+[UC4 Editar Usuário](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC4---Editar-Usu%C3%A1rio)
 
-[UC05-Resgatar Senha](UC21---Matricular-alunos-na-turma)
+[UC5 Excluir Usuário](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC5-Excluir-Usu%C3%A1rio)
 
+[UC6 Resgatar Senha](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC6-Resgatar-Senha)
+
+[UC7 Visualizar Saldo Devedor](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC7-Visualizar-Saldo-Devedor)
+
+[UC8 Efetuar Pagamento](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC8-Efetuar-Pagamento)
+
+[UC9 Liberar Cabine](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC9-Liberar-Cabine)
 
 #### 5.                  Visão Lógica
 
