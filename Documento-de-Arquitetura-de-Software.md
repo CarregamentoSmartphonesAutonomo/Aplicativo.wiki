@@ -45,19 +45,20 @@ O sistema deve ser implementado utilizando a linguagem Java para android e como 
 
 #### 4.                  Visão de Casos de Uso
 
-Os casos de uso relevantes para a arquitetura são:
+Os casos de uso foram definidos conforme imagem mostrada abaixo:
 
-[UC01-Cadastrar curso](UC01---Cadastrar-curso)
+![Casos de Uso](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/casos%20de%20uso.png)
 
-[UC05-Cadastrar pacote](UC05---Cadastrar-pacote)
+[UC01-Cadastrar Usuário](UC01---Cadastrar-curso)
 
-[UC09-Matricular aluno](UC09---Matricular-aluno)
+[UC02-Efetuar Login](UC05---Cadastrar-pacote)
 
-[UC18-Abrir turma](UC18---Abrir-turma)
+[UC03-Editar Usuário](UC09---Matricular-aluno)
 
-[UC21-Matricular aluno na turma](UC21---Matricular-alunos-na-turma)
+[UC04-Excluir Usuário](UC18---Abrir-turma)
 
-![diagrama-caso-uso-arquitetura](http://i.imgur.com/QV1TCea.png)
+[UC05-Resgatar Senha](UC21---Matricular-alunos-na-turma)
+
 
 ##### 4.1               Realizações de Casos de Uso
 Os [diagramas de sequência](Diagramas-de-sequência-para-a-iteração-6) dos casos de uso permitem a visualização do comportamento da comunicação entre as camadas.
