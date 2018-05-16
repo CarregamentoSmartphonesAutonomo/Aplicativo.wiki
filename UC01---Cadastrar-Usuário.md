@@ -29,12 +29,12 @@ Usuário cadastrado no sistema.
 ##### 4.1 Fluxo Básico
 Ator | Sistema
 -----|----
-1 - Clica no link "Cadastre-se aqui"| - 
-- | 2 - Exibe formulário com os campos de cadastro do usuário.
-3 - | Preenche os campos e aperta no botão "Cadastrar" | -
-- | 4 - Registra os dados.
-- | 5 - Informa que o usuário foi cadastrado com sucesso.
-- | 6 - Volta pra tela de login.
+1 - Clica no link "Cadastre-se aqui"|- 
+-| 2 - Exibe formulário com os campos de cadastro do usuário.
+3 - Preenche os campos e aperta no botão "Cadastrar". |-
+-| 4 - Registra os dados.
+-| 5 - Informa que o usuário foi cadastrado com sucesso.
+-| 6 - Volta pra tela de login.
 
 ##### 4.2 Fluxos Alternativos
 Não se aplica.
