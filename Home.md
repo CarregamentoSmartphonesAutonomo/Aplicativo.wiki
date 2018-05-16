@@ -10,13 +10,13 @@
 
 >> [Plano de Gerência de Configuração](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/Plano-de-ger%C3%AAncia-de-configura%C3%A7%C3%A3o)
 
->> [Documento de Arquitetura]()
+>> [Documento de Arquitetura](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/Documento-de-Arquitetura-de-Software)
 
 >> [Diagrama de Classe](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/Diagrama-de-Classe)
 
->> [Diagrama de Casos de Uso]()
+>> [Diagrama de Casos de Uso](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/Diagrama-de-Casos-de-Uso)
 
->> [Modelo de Entidade e Relacionamento]()
+>> [Modelo de Entidade e Relacionamento](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/Modelo-de-Entidade-e-Relacionamento)
 
 >**Releases**
 
