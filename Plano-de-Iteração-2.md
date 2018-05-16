@@ -6,6 +6,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 25/04/2018|1.0|Criação do documento|Hugo Martins
+26/04/2018|2.0|Inserindo cronograma| Hugo Martins
 
 #### 1.                  Introdução
 Esse documento descreve o planejamento da Iteração 2 do desenvolvimento do aplicativo CaCelu.
@@ -33,7 +34,7 @@ O plano está organizado nos seguintes aspectos:
 
 
 #### 2.                  Plano
-![Cronograma]()
+![Cronograma](https://i.imgur.com/7NSGunX.png)
 
 #### 3.                  Recursos
 Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plano de Desenvolvimento de Software]().
