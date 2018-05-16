@@ -20,14 +20,15 @@ Sistema CaCelu
 ##### 1.4 Ator Principal
 
 #### 2. Pré-Condições
-.
+. Estar logado na página principal do aplicativo
 #### 3. Pós-Condições
-.
+. Retornar a página principal do aplicativo
 
 #### 4. Fluxo de Eventos
 ##### 4.1 Fluxo Básico
 Ator | Sistema
 -----|----
+Usuário | Android
 
 ##### 4.2 Fluxos Alternativos
 
