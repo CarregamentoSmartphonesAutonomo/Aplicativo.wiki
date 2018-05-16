@@ -26,8 +26,6 @@ Usuário
 
 #### 4. Fluxo de Eventos
 ##### 4.1 Fluxo Básico
-Ator | Sistema
------|----
 Ator|Sistema
 -----|----
 1 - Clica na opção do menu de editar usuário.|- 
