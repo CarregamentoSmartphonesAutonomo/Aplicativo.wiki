@@ -19,7 +19,7 @@ Esse documento trata de elementos arquiteturais e leva em consideração as espe
 [Clique aqui para ampliar](https://imgur.com/LX1HHhF)
 
 ![Diagrama de Classe](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/Diagrama%20de%20Classe%20CaCelu.png)
-
+[Clique aqui para ampliar](https://imgur.com/a/aHaEvBs)
 
 ##### 1.4               Visão Geral
 
@@ -36,6 +36,7 @@ A camada Controller é responsável por processar as informações provenientes 
 Na imagem abaixo pode ser vista a estrutura de comunicação estabelecida entre as camadas.
 
 ![Arquitetura](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/Arquitetura.png)
+[Clique aqui para ampliar](https://imgur.com/a/ODmb6kh)
 
 #### 3.                  Metas, Restrições e Decisões Arquiteturais
 
@@ -49,6 +50,7 @@ O sistema deve ser implementado utilizando a linguagem Java para android e como 
 Os casos de uso foram definidos conforme imagem mostrada abaixo:
 
 ![Casos de Uso](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/casos%20de%20uso.png)
+[Clique aqui para ampliar](https://imgur.com/LX1HHhF)
 
 [UC1 Cadastrar Usuário](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC01---Cadastrar-Usu%C3%A1rio)
 
@@ -86,9 +88,11 @@ A camada Model contém as classes que representam o domínio da aplicação, con
 A imagem abaixo exemplifica as comunicações entre as camadas elucidadas acima.
 
 ![Arquitetura](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/Arquitetura.png)
+[Clique aqui para ampliar](https://imgur.com/a/ODmb6kh)
 
 #### 6.    Visão de dados
 
 Na visão de dados é apresentado o MER, modelo que representam as entidades e relacionamentos no banco de dados.
 
 ![MER](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/MER%20CaCelu.png)
+[Clique aqui para ampliar](https://imgur.com/a/kbH4kGX)
