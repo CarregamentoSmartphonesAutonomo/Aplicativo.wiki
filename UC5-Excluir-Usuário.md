@@ -7,8 +7,9 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-07/04/2018| 1.0 | Criação do documento | Hugo Martins
-15/05/2018| 2.0 | Preenchendo as especificações | Kleber Brito 
+27/04/2018| 1.0 | Criação do documento | Hugo Martins
+28/04/2018| 2.0 | Preenchendo as especificações | Kleber Brito
+28/04/2018| 3.0 | Revisão do documento | Hugo Martins 
 #### 1. Caso de Uso: UC5 - Excluir Usuário
 ##### 1.1 Breve Descrição
 Através dessa funcionalidade será possível excluir a própria conta de usuário cadastrada previamente 
@@ -27,9 +28,15 @@ Usuário
 ##### 4.1 Fluxo Básico
 Ator | Sistema
 -----|----
-Usuário | Android
-
-Estando logado na página principal do aplicativo, clica-se no botão chamado deletar perfil. Uma mensagem de confirmação aparece perguntando se o usuário "Tem certeza?". Ao clicar em sim o usuário é automaticamente deslogado e enviado para a tela de login do aplicativo
+Ator|Sistema
+-----|----
+1 - Clica na opção do menu de editar usuário.|- 
+-|2 - Exibe o formulário com os dados do usuário.
+3 - Clica no botão "Excluir Conta".|- 
+-|4 - solicita confirmação da exclusão da conta. 
+5 - Clica no botão "Sim".|-
+-|6 - Exclui conta do usuário.
+-|7 - Retorna para tela de login.
 
 ##### 4.2 Fluxos Alternativos
 Não se aplica
