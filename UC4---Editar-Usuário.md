@@ -8,7 +8,9 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 27/04/2018| 1.0 | Criação do documento | Hugo Martins
-15/05/2018| 2.0 | Preenchendo especificação | Kleber Brito
+28/04/2018| 2.0 | Preenchendo especificação | Kleber Brito
+28/04/2018| 3.0 | Rebissão do documento | Hugo Martins
+
 
 #### 1. Caso de Uso: UC4 - Editar Usuário
 
@@ -21,17 +23,19 @@ Importante
 ##### 1.4 Ator Principal
 Usuário
 #### 2. Pré-Condições
-. Estar logado na página principal do aplicativo
+Estar logado na página principal do aplicativo
 #### 3. Pós-Condições
-. Retornar a página principal do aplicativo
+Retornar a página principal do aplicativo
 
 #### 4. Fluxo de Eventos
 ##### 4.1 Fluxo Básico
-Ator | Sistema
+Ator|Sistema
 -----|----
-Usuário | Android
-
-Estando logado na página principal do aplicativo, clica-se no botão chamado editar perfil. O Usuário é redirecionado para o formulário de cadastro inicial, podendo-se assim sobreescrever as informações pessoais. Dessa maneira salvando as ao clicar no botão Salvar.
+1 - Clica na opção do menu de editar usuário.|- 
+-|2 - Exibe o formulário com os dados do usuário.
+3 - Preenche os novos dados e solicita a alteração.|- 
+-|4 - Altera os dados. 
+-|5 - Informa que os dados do usuário foram alterados. 
 
 ##### 4.2 Fluxos Alternativos
 Não se aplica
