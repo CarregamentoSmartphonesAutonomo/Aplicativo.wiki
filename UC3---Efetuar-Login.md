@@ -35,6 +35,8 @@ Ator | Sistema
 ##### 4.2 Fluxos Alternativos
 Não se aplica.
 ##### 4.3 Fluxo de Exceção
+Ator | Sistema
+-----|----
 1 - Preenche os campos do email ou senha não cadastrados na tela inicial do sistema.|-
 -| 2 - Verifica os dados.
 -|3 - Informa que os campos não foram preenchidos corretamente.
