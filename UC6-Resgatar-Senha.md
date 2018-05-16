@@ -8,6 +8,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 07/04/2018| 1.0 | Criação do documento | Hugo Martins
+15/05/2018| 2.0 | Preenchendo as especificações | Kleber Brito
 
 #### 1. Caso de Uso: UC6 - Resgatar Senha
 
@@ -30,10 +31,10 @@ Ator | Sistema
 -----|----
 Usuário | Android
 
-Estando na página de login do aplicativo, clica-se em esqueci minha senha. Preenche com o mesmo email cadastrado previamento, clica no botão chamado enviar e logo em seguida aperta sim na tela de confirmação
+Estando na página de login do aplicativo, clica-se em esqueci minha senha. Preenche com o mesmo email cadastrado previamento, clica no botão chamado enviar e logo em seguida aperta sim na tela de confirmação. Um email com o login e senha é obtido no email do usuário
 
 ##### 4.2 Fluxos Alternativos
-Não se aplica
+Estando na página de login do aplicativo, clica-se em esqueci minha senha. Preenche com um email inexistente no banco de dados do aplicativo e clica em enviar. Uma mensagem chamada email incorreto é exibida para o usuário
 ##### 4.3 Fluxo de Exceção
 Não se aplica
 
