@@ -31,7 +31,7 @@ Ator | Sistema
 -----|----
 Usuário | Android
 
-Estando na página principal do aplicativo, clica-se no botão chamado editar perfil. O Usuário é redirecionado para o formulário de cadastro inicial, podendo-se assim sobreescrever as informações pessoais. 
+Estando na página principal do aplicativo, clica-se no botão chamado editar perfil. O Usuário é redirecionado para o formulário de cadastro inicial, podendo-se assim sobreescrever as informações pessoais. Salvando as logo em seguida ao clicar no botão Salvar.
 
 ##### 4.2 Fluxos Alternativos
 Não se aplica
