@@ -36,6 +36,7 @@ A camada Controller é responsável por processar as informações provenientes 
 Na imagem abaixo pode ser vista a estrutura de comunicação estabelecida entre as camadas.
 
 ![Arquitetura](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/Arquitetura.png)
+
 [Clique aqui para ampliar](https://imgur.com/a/ODmb6kh)
 
 #### 3.                  Metas, Restrições e Decisões Arquiteturais
@@ -88,6 +89,7 @@ A camada Model contém as classes que representam o domínio da aplicação, con
 A imagem abaixo exemplifica as comunicações entre as camadas elucidadas acima.
 
 ![Arquitetura](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/Arquitetura.png)
+
 [Clique aqui para ampliar](https://imgur.com/a/ODmb6kh)
 
 #### 6.    Visão de dados
