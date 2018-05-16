@@ -7,7 +7,7 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-20/05/2018| 1.0 | Criação do documento | Hugo Martins
+20/04/2018| 1.0 | Criação do documento | Hugo Martins
 15/05/2018| 2.0 | Preenchendo as especificações | Kleber Brito
 
 #### 1. Caso de Uso: UC9 - Liberar Cabine
@@ -22,7 +22,7 @@ Importante
 ##### 1.4 Ator Principal
 Raspberry
 #### 2. Pré-Condições
-.Pagamento realizado corretamento
+.Pagamento realizado corretamente
 #### 3. Pós-Condições
 .Cabine liberada
 
@@ -36,10 +36,14 @@ Realizando a autenticação, o reconhecimento facial e o pagamento via pagSeguro
 
 ##### 4.2 Fluxos Alternativos
 1_Usuário não conseguir logar-se no sistema
+
 2_Usuário não realizar adequadamente o procedimento de reconhecimento facial
+
 3_Usuário digitar incorretamente os dados referentes ao cartão de crédito
 
 ##### 4.3 Fluxo de Exceção
 1_Sistema de reconhecimento facial não conseguir reconhecer adequadamente o individuo
+
 2_API da pagSeguro estar indisponível
+
 3_Cartão de crédito não ser aprovado
