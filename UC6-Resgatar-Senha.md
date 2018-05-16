@@ -8,7 +8,8 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 07/04/2018| 1.0 | Criação do documento | Hugo Martins
-15/05/2018| 2.0 | Preenchendo as especificações | Kleber Brito
+08/04/2018| 2.0 | Preenchendo as especificações | Kleber Brito
+08/04/2018| 3.0 | revisão do documento | Hugo Martins
 
 #### 1. Caso de Uso: UC6 - Resgatar Senha
 
@@ -21,20 +22,27 @@ Importante
 ##### 1.4 Ator Principal
 Usuário
 #### 2. Pré-Condições
-.Estar na tela de login do aplicativo
+Estar na tela de login do aplicativo
 #### 3. Pós-Condições
-.Retornar a tela de login do aplicativo
+Retornar a tela de login do aplicativo
 
 #### 4. Fluxo de Eventos
 ##### 4.1 Fluxo Básico
 Ator | Sistema
 -----|----
-Usuário | Android
-
-Estando na página de login do aplicativo, clica-se em esqueci minha senha. Preenche com o mesmo email cadastrado previamento, clica no botão chamado enviar e logo em seguida aperta sim na tela de confirmação. Um email com o login e senha é obtido no email do usuário
+1 - Clica na opção "Esqueci minha senha".|- 
+-|2 - Exibe o formulário solicitando email cadastrado.
+3 - Preenche email e clica no botão "enviar".|- 
+-|4 - Verifica email. 
+-|5 - Envia ao email do usuário a senha cadastrada.
 
 ##### 4.2 Fluxos Alternativos
-Estando na página de login do aplicativo, clica-se em esqueci minha senha. Preenche com um email inexistente no banco de dados do aplicativo e clica em enviar. Uma mensagem chamada email incorreto é exibida para o usuário
+Não se aplica.
 ##### 4.3 Fluxo de Exceção
-Não se aplica
+Ator | Sistema
+-----|----
+3.1 - Preenche email não cadastrado no sistema e clica no botão "enviar".|- 
+-|4 - Verifica email.
+-|4.1 - Informa que o email não está cadastrado no sistema.
+-|4.2 - Volta pra tela de login.
 
