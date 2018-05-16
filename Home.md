@@ -4,7 +4,7 @@
 
 ##### CaCelu - Artefatos do projeto
 
->> [Documento de Visão]()
+>> [Documento de Visão](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/Documento-de-Vis%C3%A3o)
 
 >> [Plano de Desenvolvimento de Software](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/Plano-de-desenvolvimento-de-software)
 
