@@ -6,7 +6,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 11/04/2018|1.0|Criação do documento|Hugo Martins
-12/04/2018|2.0| Inserindo cronograma
+12/04/2018|2.0| Inserindo cronograma|Hugo Martins
 
 #### 1.                  Introdução
 Esse documento descreve o planejamento da Iteração 1 do desenvolvimento do aplicativo CaCelu.
