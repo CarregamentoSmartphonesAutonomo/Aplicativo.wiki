@@ -14,15 +14,3 @@
 
 [UC03 - Efetuar Login](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC3---Efetuar-Login)
 
-#### Fim da iteração
-###### Mudanças solicitadas
-|ID|Mudança|
-|-------|--------------|
-|01|Aqui a mudança 1|
-|02|Aqui a mudança 2|
-
-###### Débitos
-|ID|Débito|
-|-------|--------------|
-|01|Aqui o débito 1|
-|02|Aqui o débito 2|
