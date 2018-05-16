@@ -13,7 +13,7 @@ Data|Versão|Descrição|Autor
 #### 1. Caso de Uso: UC4 - Editar Usuário
 
 ##### 1.1 Breve Descrição
-Através dessa funcionalidade será possível editar informações do usuário que não correspondam a verdade no momento
+Através dessa funcionalidade será possível editar informações do usuário que não correspondam a veracidade no momento
 ##### 1.2 Escopo
 Sistema CaCelu
 ##### 1.3 Nível
@@ -30,6 +30,7 @@ Usuário
 Ator | Sistema
 -----|----
 Usuário | Android
+
 Estando na página principal do aplicativo, clica-se no botão chamado editar perfil. O Usuário é redirecionado para o formulário de cadastro inicial, podendo-se assim sobreescrever as informações pessoais. 
 
 ##### 4.2 Fluxos Alternativos
