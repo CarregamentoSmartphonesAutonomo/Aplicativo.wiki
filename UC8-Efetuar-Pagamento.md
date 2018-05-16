@@ -8,7 +8,8 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 10/05/2018| 1.0 | Criação do documento | Hugo Martins
-
+15/05/2018| 2.0 | Preenchendo as especificações | Kleber Brito
+ 
 #### 1. Caso de Uso: UC8 - Efetuar Pagamento
 
 ##### 1.1 Breve Descrição
