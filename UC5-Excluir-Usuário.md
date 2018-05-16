@@ -16,7 +16,7 @@ Através dessa funcionalidade será possível excluir a própria conta de usuár
 ##### 1.2 Escopo
 Sistema CaCelu
 ##### 1.3 Nível
-Importante
+Objetivo do usuário.
 ##### 1.4 Ator Principal
 Usuário
 #### 2. Pré-Condições
