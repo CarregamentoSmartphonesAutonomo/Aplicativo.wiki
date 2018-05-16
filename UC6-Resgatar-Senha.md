@@ -18,7 +18,7 @@ Funcionalidade que permitirá o usuário recuperar a sua senha de acesso no apli
 ##### 1.2 Escopo
 Sistema CaCelu
 ##### 1.3 Nível
-Importante
+Objetivo do usuário.
 ##### 1.4 Ator Principal
 Usuário
 #### 2. Pré-Condições
