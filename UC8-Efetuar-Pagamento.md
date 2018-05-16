@@ -36,5 +36,6 @@ Estando na página de pagamento, o usuário preenche os dados do cartão de cré
 ##### 4.2 Fluxos Alternativos
 Não se aplica
 ##### 4.3 Fluxo de Exceção
-Estando na página de pagamento, o usuário preenche os dados do cartão de crédito (número, nome do proprietário, código de segurança e data de vencimento), clica em efetuar pagamento, e é apresentado que o saldo é insuficiente. 
+1_Estando na página de pagamento, o usuário preenche os dados do cartão de crédito (número, nome do proprietário, código de segurança e data de vencimento), clica em efetuar pagamento, e é apresentado que o saldo é insuficiente. 
 
+2_API da pagSeguro estar indisponível
