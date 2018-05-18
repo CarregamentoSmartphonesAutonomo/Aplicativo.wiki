@@ -1,6 +1,6 @@
 #CaCelu
 
-![CaCelu](https://i.imgur.com/fhAvraj.png)
+![Logo](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/logo.png)
 
 ##### CaCelu - Artefatos do projeto
 
