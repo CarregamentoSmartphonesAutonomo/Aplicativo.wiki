@@ -8,7 +8,7 @@
 [Plano de Iteração](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/Plano-de-Itera%C3%A7%C3%A3o-1)
 
 #### Casos de Uso
-[UC01 - Cadastrar Usuário](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC01---Cadastrar-Usu%C3%A1rio)
+[UC01 - Cadastrar Usuário](UC1---Cadastrar-Usuário)
 
-[UC02 - Efetuar Login](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC3---Efetuar-Login)
+[UC02 - Efetuar Login](UC2---Efetuar-Login)
 
