@@ -12,7 +12,7 @@ Data|Versão|Descrição|Autor
 28/04/2018| 3.0 | Rebissão do documento | Hugo Martins
 
 
-#### 1. Caso de Uso: UC4 - Editar Usuário
+#### 1. Caso de Uso: UC3 - Editar Usuário
 
 ##### 1.1 Breve Descrição
 Através dessa funcionalidade será possível editar informações do usuário que não correspondam a veracidade no momento
