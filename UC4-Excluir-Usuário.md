@@ -10,7 +10,7 @@ Data|Versão|Descrição|Autor
 27/04/2018| 1.0 | Criação do documento | Hugo Martins
 28/04/2018| 2.0 | Preenchendo as especificações | Kleber Brito
 28/04/2018| 3.0 | Revisão do documento | Hugo Martins 
-#### 1. Caso de Uso: UC5 - Excluir Usuário
+#### 1. Caso de Uso: UC4 - Excluir Usuário
 ##### 1.1 Breve Descrição
 Através dessa funcionalidade será possível excluir a própria conta de usuário cadastrada previamente 
 ##### 1.2 Escopo
