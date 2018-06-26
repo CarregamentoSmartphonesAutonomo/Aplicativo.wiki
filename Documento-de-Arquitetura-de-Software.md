@@ -52,23 +52,21 @@ Os casos de uso foram definidos conforme imagem mostrada abaixo:
 ![Casos de Uso](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/casos%20de%20uso.png)
 [Clique aqui para ampliar](https://imgur.com/LX1HHhF)
 
-[UC1 Cadastrar Usuário](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC01---Cadastrar-Usu%C3%A1rio)
+[UC1 Cadastrar Usuário](UC01---Cadastrar-Usuário)
 
-[UC2 Listar Usuários](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC2---Listar-Usu%C3%A1rios)
+[UC2 Efetuar Login](UC2---Efetuar-Login)
 
-[UC3 Efetuar Login](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC3---Efetuar-Login)
+[UC3 Editar Usuário](UC3---Editar-Usuário)
 
-[UC4 Editar Usuário](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC4---Editar-Usu%C3%A1rio)
+[UC4 Excluir Usuário](UC4-Excluir-Usuário)
 
-[UC5 Excluir Usuário](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC5-Excluir-Usu%C3%A1rio)
+[UC5 Resgatar Senha](UC5-Resgatar-Senha)
 
-[UC6 Resgatar Senha](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC6-Resgatar-Senha)
+[UC6 Visualizar Saldo Devedor](UC6-Visualizar-Saldo-Devedor)
 
-[UC7 Visualizar Saldo Devedor](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC7-Visualizar-Saldo-Devedor)
+[UC7 Efetuar Pagamento](UC7-Efetuar-Pagamento)
 
-[UC8 Efetuar Pagamento](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC8-Efetuar-Pagamento)
-
-[UC9 Liberar Cabine](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC9-Liberar-Cabine)
+[UC8 Liberar Cabine](UC8-Liberar-Cabine)
 
 #### 5.                  Visão Lógica
 
