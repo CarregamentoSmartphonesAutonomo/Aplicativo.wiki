@@ -10,7 +10,7 @@ Data|Versão|Descrição|Autor
 12/04/2018| 1.0 | Criação do documento | Hugo Martins
 13/04/2018| 2.0 | Preenchimento do documento | Hugo Martins
 
-#### 1. Caso de Uso: UC3 - Efetuar Login
+#### 1. Caso de Uso: UC2 - Efetuar Login
 
 ##### 1.1 Breve Descrição
 Caso de Uso que permite o usuário efetuar login e acessar o sistema.
