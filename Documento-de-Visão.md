@@ -8,6 +8,7 @@ Data|Versão|Descrição|Autor
 27/03/2018|1.0|Criação do documento|Kléber Brito
 27/03/2018|2.0|Escrita e revisão do documento|Hugo Martins
 11/04/2018|3.0|Refinando documento|Hugo Martins
+26/06/2018|4.0|Refinando documento|Hugo Martins
 
 #### 1.                  Introdução
 A criação deste documento tem como objetivo apresentar o sistema _CaCelu_ que
@@ -115,7 +116,7 @@ de até 30 minutos;
 
 #### 9.                  Restrições de _design_
 
-1 - O sistema será desenvolvido na linguagem de programação _Android_ e fará comunicação via _Python_ com a _`raspberry`_.
+1 - O sistema será desenvolvido na linguagem de programação _Android_ e fará comunicação via _Python_ com a _`raspberry Pi`_.
 
 2 - O desenvolvimento do sistema utilizará as práticas agéis de entregas continuas, mas
 especificamente a metodologia RUPAgil.
