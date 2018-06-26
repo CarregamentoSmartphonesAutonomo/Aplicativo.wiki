@@ -11,7 +11,7 @@ Data|Versão|Descrição|Autor
 08/04/2018| 2.0 | Preenchendo as especificações | Kleber Brito
 08/04/2018| 3.0 | revisão do documento | Hugo Martins
 
-#### 1. Caso de Uso: UC6 - Resgatar Senha
+#### 1. Caso de Uso: UC5 - Resgatar Senha
 
 ##### 1.1 Breve Descrição
 Funcionalidade que permitirá o usuário recuperar a sua senha de acesso no aplicativo via email
