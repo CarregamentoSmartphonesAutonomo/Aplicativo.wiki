@@ -20,7 +20,7 @@ Esse documento trata de elementos arquiteturais e leva em consideração as espe
 [Clique aqui para ampliar](https://imgur.com/LX1HHhF)
 
 ![Diagrama de Classe](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/Diagrama%20de%20Classe%20CaCelu.png)
-[Clique aqui para ampliar](https://imgur.com/a/aHaEvBs)
+[Clique aqui para ampliar](https://i.imgur.com/oWcXXyw.jpg)
 
 ##### 1.4               Visão Geral
 
