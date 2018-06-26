@@ -10,7 +10,7 @@ Data|Versão|Descrição|Autor
 20/04/2018| 1.0 | Criação do documento | Hugo Martins
 15/05/2018| 2.0 | Preenchendo as especificações | Kleber Brito
 
-#### 1. Caso de Uso: UC9 - Liberar Cabine
+#### 1. Caso de Uso: UC8 - Liberar Cabine
 
 ##### 1.1 Breve Descrição
 Funcionalidade responsável pelo mecanismo de segurança do celular que ao ser efetuado tudo corretamente, emitirá um sinal para o raspberry pi destravar a cabine  
