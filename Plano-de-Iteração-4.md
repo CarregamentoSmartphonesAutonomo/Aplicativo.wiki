@@ -37,8 +37,8 @@ O plano está organizado nos seguintes aspectos:
 ![Cronograma](https://i.imgur.com/3sBFHSL.png)
 
 #### 3.                  Recursos
-Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plano de Desenvolvimento de Software]().
+Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plano de Desenvolvimento de Software](Plano-de-desenvolvimento-de-software).
 
 #### 4.                  Casos de Uso
 
-[UC09 - Liberar Cabine](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC9-Liberar-Cabine)
+[UC08 - Liberar Cabine](UC8-Liberar-Cabine)
