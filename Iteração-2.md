@@ -8,9 +8,9 @@
 [Plano de Iteração](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/Plano-de-Itera%C3%A7%C3%A3o-2)
 
 #### Casos de Uso
-[UC04 - Editar Usuário](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC4---Editar-Usu%C3%A1rio)
+[UC03 - Editar Usuário](UC3---Editar-Usuário)
 
-[UC05 - Excluir Usuário](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC5-Excluir-Usu%C3%A1rio)
+[UC04 - Excluir Usuário](UC4-Excluir-Usuário)
 
-[UC06 - Resgatar Senha](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC6-Resgatar-Senha)
+[UC05 - Resgatar Senha](UC5-Resgatar-Senha)
 
