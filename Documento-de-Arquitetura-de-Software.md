@@ -19,7 +19,7 @@ Esse documento trata de elementos arquiteturais e leva em consideração as espe
 ![Casos de Uso](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/casos%20de%20uso.png)
 [Clique aqui para ampliar](https://imgur.com/LX1HHhF)
 
-![Diagrama de Classe](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/Diagrama%20de%20Classe%20CaCelu.png)
+![Diagrama de Classe](https://i.imgur.com/oWcXXyw.jpg)
 [Clique aqui para ampliar](https://i.imgur.com/oWcXXyw.jpg)
 
 ##### 1.4               Visão Geral
