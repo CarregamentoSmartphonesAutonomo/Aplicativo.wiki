@@ -8,7 +8,7 @@
 [Plano de Iteração](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/Plano-de-Itera%C3%A7%C3%A3o-3)
 
 #### Casos de Uso
-[UC07 - Visualizar Saldo Devedor]()
+[UC06 - Visualizar Saldo Devedor](UC6-Visualizar-Saldo-Devedor)
 
-[UC08 - Efetuar Pagamento]()
+[UC07 - Efetuar Pagamento](UC7-Efetuar-Pagamento)
 
