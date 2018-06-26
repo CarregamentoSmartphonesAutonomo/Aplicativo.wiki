@@ -10,7 +10,7 @@ Data|Versão|Descrição|Autor
 10/05/2018| 1.0 | Criação do documento | Hugo Martins
 15/05/2018|2.0 | Preenchendo especificações | Kleber Brito
 
-#### 1. Caso de Uso: UC7 - Visualizar Saldo Devedor
+#### 1. Caso de Uso: UC6 - Visualizar Saldo Devedor
 
 ##### 1.1 Breve Descrição
 Esta funcionalidade mostrará ao usuário o tempo ao qual o celular dele ficou carregando e qual o valor que será cobrado
