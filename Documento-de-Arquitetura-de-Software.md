@@ -6,6 +6,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 09/05/2018|1.0|Criação do documento|Kleber Brito
+09/05/2018|2.0|Revisão do documento|Hugo Martins
 
 #### 1.                  Introdução
 Esse documento apresenta uma visão acerca da arquitetura de software utilizada para o desenvolvimento do CaCelu.
