@@ -18,12 +18,12 @@ A finalidade desse plano é definir os principais aspectos considerados no plane
 O projeto de desenvolvimento do CaCelu está fazendo uso do Processo Unificado Ágil (AUP), para isso o desenvolvimento do projeto está dividido em iterações e o escopo desse documento é a definição da iteração de número 3.
 
 ##### 1.3               Definições, Acrônimos e Abreviações
-Consultar Documento de Visão, seção [Glossário]().
+Consultar [Documento de Visão](Documento-de-Visão), seção Glossário.
 
 ##### 1.4               Referências
 Esse plano de iteração utilizou como referência os seguintes documentos:
-* [Documento de Visão]();
-* [Plano de Desenvolvimento de Software]().
+* [Documento de Visão](Documento-de-Visão);
+* [Plano de Desenvolvimento de Software](Plano-de-desenvolvimento-de-software).
 
 
 ##### 1.5               Visão Geral
@@ -40,6 +40,6 @@ O plano está organizado nos seguintes aspectos:
 Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plano de Desenvolvimento de Software]().
 
 #### 4.                  Casos de Uso
-[UC07 - Visualizar Saldo Devedor](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC7-Visualizar-Saldo-Devedor)
+[UC06 - Visualizar Saldo Devedor](UC6-Visualizar-Saldo-Devedor)
 
-[UC08 - Efetuar Pagamento](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/UC8-Efetuar-Pagamento)
+[UC07 - Efetuar Pagamento](UC7-Efetuar-Pagamento)
