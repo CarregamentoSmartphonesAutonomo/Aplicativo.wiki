@@ -40,8 +40,6 @@ O plano está organizado nos seguintes aspectos:
 Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plano de Desenvolvimento de Software]().
 
 #### 4.                  Casos de Uso
-[UC01 - Cadastrar Usuário]()
+[UC01 - Cadastrar Usuário](UC01---Cadastrar-Usuário)
 
-[UC02 - Listar Usuários]()
-
-[UC03 - Efetuar Login]()
+[UC02 - Efetuar Login](UC2---Efetuar-Login)
