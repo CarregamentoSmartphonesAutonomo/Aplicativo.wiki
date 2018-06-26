@@ -30,7 +30,7 @@ Raspberry
 ##### 4.1 Fluxo Básico
 Ator | Sistema
 -----|----
-Raspberry pi | Android
+_Raspberry Pi_ | _Android_
 
 Realizando a autenticação, o reconhecimento facial e o pagamento via pagSeguro a cabine será destravada para a recuperação do celular pelo seu proprietário 
 
