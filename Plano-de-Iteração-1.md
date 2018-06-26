@@ -23,7 +23,7 @@ Consultar Documento de Visão, seção [Glossário]().
 ##### 1.4               Referências
 Esse plano de iteração utilizou como referência os seguintes documentos:
 * [Documento de Visão]();
-* [Plano de Desenvolvimento de Software]().
+* [Plano de Desenvolvimento de Software](Plano-de-desenvolvimento-de-software).
 
 
 ##### 1.5               Visão Geral
@@ -37,7 +37,7 @@ O plano está organizado nos seguintes aspectos:
 ![Cronograma](https://i.imgur.com/sFiYqJy.png)
 
 #### 3.                  Recursos
-Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plano de Desenvolvimento de Software]().
+Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plano de Desenvolvimento de Software](Plano-de-desenvolvimento-de-software).
 
 #### 4.                  Casos de Uso
 [UC01 - Cadastrar Usuário](UC01---Cadastrar-Usuário)
