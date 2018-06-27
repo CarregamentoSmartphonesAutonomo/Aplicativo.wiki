@@ -85,14 +85,13 @@ O projeto está dividido em iterações e cada iteração é divida em quatro fa
 Iteração|Casos de Uso|Data de início|Data de Fim
 -------|---------------|---------|----------
 01|UC01 - Cadastrar Usuário|11/04|24/04
-01|UC02 - Listar Usuários|11/04|24/04
-01|UC03 - Efetuar Login|11/04|24/04
-02|UC04 - Editar Usuário|25/04|08/05
-02|UC05 - Excluir Usuário|25/04|08/05
-02|UC06 - Resgatar Senha|25/04|08/05
-03|UC07 - Visualizar Saldo Devedor|09/05|22/05
-03|UC08 - Efetuar Pagamento|09/05|22/05
-04|UC09 - Liberar Cabine|23/05|13/06
+01|UC02 - Efetuar Login|11/04|24/04
+02|UC03 - Editar Usuário|25/04|08/05
+02|UC04 - Excluir Usuário|25/04|08/05
+02|UC05 - Resgatar Senha|25/04|08/05
+03|UC06 - Visualizar Saldo Devedor|09/05|22/05
+03|UC07 - Efetuar Pagamento|09/05|22/05
+04|UC08 - Liberar Cabine|23/05|13/06
 
 ##### 4.2.2          Recursos Humanos do Projeto
  Os recursos humanos do projeto consistem em uma equipe é formada por três integrantes:
