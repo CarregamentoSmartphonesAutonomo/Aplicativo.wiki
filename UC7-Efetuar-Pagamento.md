@@ -29,13 +29,21 @@ Usuário
 ##### 4.1 Fluxo Básico
 Ator | Sistema
 -----|----
-Usuário | Pagseguro
-
-Estando na página de pagamento, o usuário preenche os dados do cartão de crédito (número, nome do proprietário, código de segurança e data de vencimento), clica em efetuar pagamento, e logo em seguida em confirmar  
-
+1 - Clica no botão chamado "Saldo de Pagamento".|- 
+-|2 - Redireciona para uma nova página contendo o tempo decorrido, o valor a ser pago e uma opção para efetuar pagamento.
+3 - preenche os dados do cartão de crédito e clica no botão "Efetuar pagamento".|- 
+-|4 - Redireciona para a página do pagamento. 
+5 - Clica no botão "Confirmar".|-
+-|6 - Informa que o pagamento foi realizado com sucesso.
+-|7 - Redireciona para a página inicial.
+ 
 ##### 4.2 Fluxos Alternativos
 Não se aplica
 ##### 4.3 Fluxo de Exceção
-1_Estando na página de pagamento, o usuário preenche os dados do cartão de crédito (número, nome do proprietário, código de segurança e data de vencimento), clica em efetuar pagamento, e é apresentado que o saldo é insuficiente. 
-
+Ator | Sistema
+-----|----
+3 - preenche os dados do cartão de crédito e clica no botão "Efetuar pagamento".|- 
+-|3.1 - Informa que o saldo é insuficiente. 
+-|3.2 - Redireciona para a página inicial.
+ 
 2_API da pagSeguro estar indisponível
