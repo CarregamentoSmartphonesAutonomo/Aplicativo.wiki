@@ -45,5 +45,9 @@ Ator | Sistema
 3 - preenche os dados do cartão de crédito e clica no botão "Efetuar pagamento".|- 
 -|3.1 - Informa que o saldo é insuficiente. 
 -|3.2 - Redireciona para a página inicial.
- 
-2_API da pagSeguro estar indisponível
+
+Ator | Sistema
+-----|----
+3 - preenche os dados do cartão de crédito e clica no botão "Efetuar pagamento".|- 
+-|3.1 - Informa que o sistema do pagSeguro está indisponível. 
+-|3.2 - Redireciona para a página inicial. 
