@@ -27,10 +27,6 @@ Usuário
 
 #### 4. Fluxo de Eventos
 ##### 4.1 Fluxo Básico
-Ator | Sistema
------|----
-Usuário | Android
-
 Estando devidamente autenticado na página principal da aplicação, clica-se no botão chamado Saldo de Pagamento. O usuário será redirecionado para uma nova página contendo o tempo decorrido, o valor a ser pago e uma opção para efetuar pagamento  
 
 ##### 4.2 Fluxos Alternativos
