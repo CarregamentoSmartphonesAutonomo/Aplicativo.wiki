@@ -8,7 +8,6 @@
 [Plano de Iteração](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/wiki/Plano-de-Itera%C3%A7%C3%A3o-4)
 
 #### Casos de Uso
-[UC09 - Realizar Reconhecimento Facial]()
 
-[UC10 - Liberar Cabine]()
+[UC08 - Liberar Cabine](UC8-Liberar-Cabine)
 
