@@ -49,8 +49,8 @@ O sistema deve ser implementado utilizando a linguagem Java para android e como 
 
 Os casos de uso foram definidos conforme imagem mostrada abaixo:
 
-![Casos de Uso](https://github.com/CarregamentoSmartphonesAutonomo/Aplicativo/blob/master/casos%20de%20uso.png)
-[Clique aqui para ampliar](https://imgur.com/LX1HHhF)
+![Casos de Uso](https://i.imgur.com/d6YOTWV.png)
+[Clique aqui para ampliar](https://i.imgur.com/d6YOTWV.png)
 
 [UC1 Cadastrar Usuário](UC1---Cadastrar-Usuário)
 
