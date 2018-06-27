@@ -37,7 +37,7 @@ O plano está organizado nos seguintes aspectos:
 ![Cronograma](https://i.imgur.com/7NSGunX.png)
 
 #### 3.                  Recursos
-Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plano de Desenvolvimento de Software]().
+Serão utilizados todos os recursos alocados para o projeto, definidos no  [Plano de Desenvolvimento de Software](Plano-de-desenvolvimento-de-software).
 
 #### 4.                  Casos de Uso
 [UC03 - Editar Usuário](UC3---Editar-Usuário)
