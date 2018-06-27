@@ -20,7 +20,7 @@ Sistema CaCelu
 ##### 1.3 Nível
 Importante
 ##### 1.4 Ator Principal
-Raspberry
+_Raspberry Pi_
 #### 2. Pré-Condições
 .Pagamento realizado corretamente
 #### 3. Pós-Condições
@@ -28,11 +28,8 @@ Raspberry
 
 #### 4. Fluxo de Eventos
 ##### 4.1 Fluxo Básico
-Ator | Sistema
------|----
-_Raspberry Pi_ | _Android_
 
-Realizando a autenticação, o reconhecimento facial e o pagamento via pagSeguro a cabine será destravada para a recuperação do celular pelo seu proprietário 
+Realizando a autenticação, o reconhecimento facial e o pagamento via pagSeguro a cabine será destravada para a recuperação do celular pelo seu proprietário.
 
 ##### 4.2 Fluxos Alternativos
 1_Usuário não conseguir logar-se no sistema
